@@ -1,0 +1,124 @@
+{
+	"spiders": [
+		"spider",
+		"web",
+		"arachnid"
+	],
+
+	"lizards": [
+		"lizard",
+		"hiss",
+		"hissed",
+		"hissing",
+		"kobold",
+		"dragon"
+	],
+
+	"undead": [
+		"skeleton",
+		"deadite",
+		"bone",
+		"zombie",
+		"zizo",
+		"necromancy",
+		"necromancer"
+	],
+
+	"snakes": [
+		"snake",
+		"slither",
+		"fangs",
+		"anaconda",
+		"viper",
+		"python"
+	],
+
+	"robots": [
+		"automation",
+		"heartfelt"
+	],
+
+	"doctors": [
+		"quack",
+		"physicker",
+		"feldsher",
+		"clinic",
+		"physician",
+		"chirurgeon",
+		"doctor",
+		"healer"
+	],
+
+	"strangers": [
+		"unknown"
+	],
+
+	"birds": [
+		"bird",
+		"beak",
+		"wing",
+		"claw",
+		"peck",
+		"flap",
+		"feather",
+		"avian",
+		"aviary",
+		"owl",
+		"griffin",
+		"eagle",
+		"chick",
+		"fowl",
+		"harpy",
+		"medicator"
+	],
+
+	"falling": [
+		"hold on",
+		"hang in there",
+		"chasm",
+		"pit",
+		"hole",
+		"fall",
+		"fell",
+		"let go",
+		"i'll catch you",
+		"slip"
+	],
+
+	"religion": [
+		"god",
+		"goddess",
+		"religion",
+		"miracle",
+		"divine",
+		"heaven",
+		"hell",
+		"underworld",
+		"afterlife",
+		"psydon",
+		"astrata",
+		"noc",
+		"dendor",
+		"abyssor",
+		"ravox",
+		"necra",
+		"xylix",
+		"pestra",
+		"malum",
+		"eora",
+		"zizo",
+		"graggar",
+		"matthios",
+		"baotha"
+	],
+
+	"jesters": [
+		"jesters",
+		"jester",
+		"clown",
+		"clowns",
+		"jokester",
+		"joker",
+		"joke"
+	]
+}
